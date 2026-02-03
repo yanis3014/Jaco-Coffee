@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 255, 255, 255;
+  --background-start-rgb: 27, 47, 35;
+  --background-end-rgb: 27, 47, 35;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: #1B2F23;
+  overflow-x: hidden;
+}
+
+html {
+  scroll-behavior: smooth;
+}
